@@ -39,4 +39,4 @@
 Get-FileHash .\SophiNita.exe -Algorithm SHA256
 ```
 
-Compare the hash against SophiNita.exe.sha256 attached to every release (Current: v1.0.16).
+Compare the hash against SophiNita.exe.sha256 attached to every release (Current: v1.0.17).
