@@ -19,7 +19,7 @@
 
 | Module | Description |
 | :--- | :--- |
-| **Autonomous 20-TPS Bridging** | Self-driving **FastBridge**, **MoonWalk**, **SkyBridge**, **GodBridge**, and **TellyBridge** with built-in automatic `WASD`, `Shift`, `Space`, `Ctrl`, and smooth 180° camera turns on a single hotkey press. |
+| **Autonomous 20-TPS Bridging** | Self-driving **FastBridge**, **DoubleNinja**, **MoonWalk**, **SkyBridge**, and **GodBridge** with built-in automatic `WASD`, `Shift`, `Space`, and `Ctrl` on a single hotkey press. |
 | **Gaussian Humanized Clicker** | Separate Left & Right clickers (`1–100 CPS` Pro), realistic Gaussian interval distribution, micro-jitter, Auto-BlockHit, Break-Block detection, and Eat-While-Clicking safety. |
 | **Smart Movement & Commands** | Hands-free **AutoSprint** (`W+Ctrl` toggle or automatic on `W`), **Interaction in Motion**, and 4 customizable **AutoCommand** slots with Unicode / clipboard / scan-code input. |
 | **DirectX 11 Glass UI & Mini-HUD** | 6 themes (`Obsidian`, `Light`, `Midnight`, `Nordic`, `Sakura`, `Jade`), 6 accent palettes, live CPS telemetry graph, Panic Stop, Hide to Tray, and translucent 2x-SSAA in-game Mini-HUD. |
@@ -39,4 +39,4 @@
 Get-FileHash .\SophiNita.exe -Algorithm SHA256
 ```
 
-Compare the hash against SophiNita.exe.sha256 attached to every release (Current: v1.0.17).
+Compare the hash against SophiNita.exe.sha256 attached to every release (Current: v1.0.18).
